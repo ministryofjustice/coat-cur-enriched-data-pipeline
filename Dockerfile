@@ -1,4 +1,4 @@
-FROM ghcr.io/ministryofjustice/analytical-platform-airflow-python-base:1.59.0@sha256:f9847e29457e68555e21e9c680b3e96f0a15335273b77d7add91519dd10ab050
+FROM ghcr.io/ministryofjustice/analytical-platform-airflow-python-base:1.63.0@sha256:8e77cc9db69c37d106f75e38267faf2a279eedfd99b5dcde93a8cb7ab76ac7c7
 
 ARG MOJAP_IMAGE_VERSION="default"
 
